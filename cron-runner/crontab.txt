@@ -1,1 +1,2 @@
-0 * * * * python3 /app/bin/main.py
+PATH=/usr/local/bin:/usr/bin:/bin
+0 * * * * /usr/local/bin/python3 /app/bin/main.py
